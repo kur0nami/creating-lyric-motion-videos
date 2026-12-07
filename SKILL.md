@@ -24,7 +24,7 @@ Build deterministic, audio-synced `1080x1920` vertical motion-graphic videos (`3
 
 3. **Build Multi-Framing HTML Engine (`index.html`)**
    - Expose `window.setTime(t)` driven by `assets/audio_env.json` and non-linear easings.
-   - **Vary spatial framing across sections:** alternate *Editorial Poster Insets* (1080x1920 canvas with outer metadata + inset clip), *Split-Screen Diptychs*, *Kinetic Camera-Tracking Rows* (mixed Heavy Sans + Italic Serif inline, solid knockouts over neon glows), *Artifact/Social Frames*, and save *Full-Bleed 1080x1920* clips for the chorus/drop. Apply a dark `.scrim` behind text over video.
+   - **Vary spatial framing across sections:** alternate *Clean Poster Insets* (borderless 1080x1920 canvas + asymmetric inset clip), *Split-Screen Diptychs*, *Kinetic Camera-Tracking Rows* (mixed Heavy Sans + Italic Serif inline, solid knockouts over neon glows), *Artifact/Social Frames*, and save *Full-Bleed 1080x1920* clips for the chorus/drop. Apply a dark `.scrim` behind text over video.
 
 4. **Preview Gate (Before Full Render)**
    - Render scene keyframes first: `node scripts/render_video.mjs --project <dir> --keyframes --times "..."`
@@ -37,6 +37,7 @@ Build deterministic, audio-synced `1080x1920` vertical motion-graphic videos (`3
 
 ## Hard Rules
 
+- **Clean borderless UI:** Never stamp outer perimeter box borders, corner monospace HUD bars (`ARTIST`, `BPM`, timecode headers/footers), or persistent filler widgets on rendered videos; keep the canvas clean edge-to-edge.
 - **Performance:** Never use CSS `backdrop-filter` or `filter: blur(>4px)` in rendered HTML scenes (stalls software Chrome `--disable-gpu`).
 - **Token spacing:** Never use `display: flex` on inline-tokenized code/lyric lines; use `display: block; white-space: pre;` (or explicit `gap`).
 - **Frame readiness:** `render_video.mjs` automatically awaits visible `<img>` frames (`complete && naturalWidth > 0`) before capture.
