@@ -6,7 +6,7 @@ Reference patterns for composing 1080x1920 vertical lyric motion graphics ground
 
 **NEVER lock an entire video inside one static centered `960x960` box on flat white.** Shift frame geometry, scale, and negative space deliberately across musical sections:
 
-- **Editorial Poster Inset:** Full `1080x1920` archival canvas (`#F2EFE9` or `#11100E`) with outer hairline margins and track metadata (`ARTIST`, `BPM`, `TIMECODE`, liner notes), placing the video clip inside an asymmetric cropped window (4:5 upper window, offset 16:9 widescreen strip, or corner cutout) paired with kinetic typography in the negative space.
+- **Clean Poster Inset:** Full `1080x1920` borderless archival canvas (`#F2EFE9` or `#11100E`) with generous negative space, placing the real video clip inside an asymmetric cropped window (4:5 upper window, offset 16:9 widescreen strip, or corner cutout) paired directly with kinetic typography.
 - **Tactile Collage & Filmstrip Band:** Multi-panel vertical strip insets, tilted 3D perspective frames (`rotateX/rotateY`), Polaroid/artifact borders, or a horizontal 35mm monochrome filmstrip running along a band while lyrics anchor above.
 - **Split-Screen Diptych:** Cropped real video occupying one structural band (`50%` or `60%`) paired cleanly against solid editorial typography in the opposing band.
 - **Full-Bleed Impact Cut (`1080x1920`):** Reserve edge-to-edge full-screen video (with a dark `.scrim`) for the **chorus or main drop** so the drop physically breaks out of the inset poster and expands the frame.
@@ -27,7 +27,7 @@ Reference patterns for composing 1080x1920 vertical lyric motion graphics ground
 - **Ban AI-slop type:** Avoid uniform single-weight centered text, fuzzy multi-color `text-shadow` neon blooms, and wide-tracked monospace filler headings.
 - **Mixed-Voice Inline Contrast:** Pair tightly tracked (`-0.04em`), heavy grotesque sans (`font-weight: 900`, `"Helvetica Neue", "Arial Black", "SF Pro Display"`) *inside the same phrase* with sharp Italic Serif (`Georgia, "Times New Roman", serif; font-style: italic`) on emotional or stretched syllables.
 - **Tactile Emphasis Over Glow:** Highlight key words using **solid rectangular knockout blocks**, clean flat ink contrast shifts, underline rules (`transform-origin: left`), or tight 3D hard drop shadows, not blurry neon glow.
-- **Integrated Micro-Metadata:** Anchor scenes with small left/edge-aligned track credits, BPM markers, bar numbers, or release liner notes so margins feel like a designed vinyl sleeve or magazine spread.
+- **Clean Borderless Canvas (No HUD Clutter):** Never render outer wireframe box borders, repetitive top/bottom corner metadata bars (`ARTIST`, `BPM`, `00:00 - 00:05`), or unneeded status badges across scenes. Let the negative space, featured footage, and lyric typography carry the frame cleanly.
 
 ## 4. Kinetic Camera-Tracking World Pattern
 
